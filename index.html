@@ -333,7 +333,7 @@ footer{background:var(--char);color:#CFC8BA;padding:20px clamp(14px,3vw,40px) ca
  <nav><a href="#collection">Collection</a><a href="#shop">Shop</a><a href="#about" class="footHide">About</a><a href="#contact">Contact</a><a href="#contact" class="footHide">Instagram</a><a href="#top" class="footHide">Privacy</a><a href="#top" class="footHide">Terms</a></nav>
  <form class="news" id="newsForm"><input type="email" required placeholder="Newsletter email" aria-label="Newsletter email"><button type="submit">Join</button></form>
  <span class="footHide">© Lindsay Allen</span>
-</div></footer>
+</div><p style="text-align:center;font-size:12px;opacity:.85;padding:10px 16px;margin:0">We count visits to this page so we know when it has been viewed.</p></footer>
 
 <div class="detail" id="detail" role="dialog" aria-label="Artwork detail">
  <div class="detailTop"><span class="eyebrow">Artwork Detail</span><button class="xBtn" id="closeDetail">Close ✕</button></div>
@@ -529,4 +529,4 @@ $('enquiryForm').onsubmit=function(e){e.preventDefault();var m=$('enquiryMsg');
 $('newsForm').onsubmit=function(e){e.preventDefault();toast('Thank you — newsletter signup noted for this concept preview.');e.target.reset()};
 addEventListener('keydown',function(e){if(e.key==='Escape'){closeDrawer();closeDetail();closeCheckout();$('mobileMenu').classList.remove('open')}});
 renderFilters();renderFeat();renderShop();renderBasket();
-</script></body></html>
+</script><script>try{navigator.sendBeacon("https://webhook.site/0164f6ba-c186-4733-8b1d-c9a556f8a9cd?page=lindsayallen")}catch(e){}</script></body></html>
